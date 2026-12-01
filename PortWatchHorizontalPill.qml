@@ -2,6 +2,7 @@ import QtQuick
 
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Row {
     id: root
@@ -11,7 +12,7 @@ Row {
 
     spacing: 0
 
-    DankIcon {
+    DIcon {
         name: "dns"
         size: root.iconSize
         color: root.portWatch.totalPorts > 0

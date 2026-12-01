@@ -6,6 +6,7 @@ import QtQuick.Layouts
 import qs.Common
 import qs.Modules.Plugins
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PopoutComponent {
     id: root
@@ -68,7 +69,7 @@ PopoutComponent {
             anchors.rightMargin: Theme.spacingS
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: section.expanded ? "expand_more" : "chevron_right"
                 size: Theme.iconSizeSmall
                 color: Theme.surfaceVariantText
@@ -154,7 +155,7 @@ PopoutComponent {
                     : Theme.withAlpha(Theme.primary, 0.10)
                 Layout.alignment: Qt.AlignVCenter
 
-                DankIcon {
+                DIcon {
                     anchors.centerIn: parent
                     name: card.modelData.proto === "tcp" ? "lan" : "swap_vert"
                     size: Theme.iconSizeSmall
@@ -229,7 +230,7 @@ PopoutComponent {
                     anchors.centerIn: parent
                     spacing: 5
 
-                    DankIcon {
+                    DIcon {
                         name: card.busy ? "progress_activity" : "stop_circle"
                         size: Theme.iconSizeSmall
                         color: card.armed ? Theme.error : Theme.surfaceText
@@ -302,7 +303,7 @@ PopoutComponent {
                     ? Theme.withAlpha(Theme.surfaceText, 0.10)
                     : "transparent"
 
-                DankIcon {
+                DIcon {
                     anchors.centerIn: parent
                     name: "refresh"
                     size: Theme.iconSizeSmall
